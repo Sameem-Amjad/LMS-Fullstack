@@ -41,3 +41,9 @@ Thumbs.db
 
 # Windows
 Thumbs.db
+
+# Local secrets and editor history (never commit)
+.env
+.env.*
+!.env.example
+.history/

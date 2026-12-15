@@ -7,7 +7,7 @@ const courseRouter = require('./routes/course')
 
 const app = express();
 const PORT = 3000;
-const uri = "mongodb+srv://muahmad710:***REMOVED***@cluster0.mnzlvoq.mongodb.net/?retryWrites=true&w=majority"
+const uri = process.env.MONGO_URI // set in .env, run with: node --env-file=.env app.js
 
 mongoose.connect(uri, { useNewUrlParser: true, useUnifiedTopology: true }).then(() => {
     console.log("Connected to MongoDB");
